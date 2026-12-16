@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:spotify="http://www.spotify.com/ns/rss"
+     xmlns:psc="http://podlove.org/simple-chapters">
+  <channel>
+    <title>Self Fortitude Age</title>
+    <link>https://www.youtube.com/@SelfFortitudeAge</link>
+    <language>en</language>
+    <copyright>© 2026 Self Fortitude Age</copyright>
+    <lastBuildDate>Wed, 16 Dec 2026 15:33:41 +0000</lastBuildDate>
+    <atom:link href="https://self-fortitude-age.github.io/sfa-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Unsentimental applied Stoicism, ego discipline, and practical emotional self-command for men who want quiet strength instead of empty self-help clichés. Real-world scenarios, Marcus Aurelius, Seneca, Epictetus, and actionable protocols.</description>
+    <itunes:subtitle>Applied Stoicism, Ego Discipline &amp; Emotional Self-Command</itunes:subtitle>
+    <itunes:author>Self Fortitude Age</itunes:author>
+    <itunes:summary>Unsentimental applied Stoicism, ego discipline, and practical emotional self-command for men who want quiet strength instead of empty self-help clichés. Real-world scenarios, Marcus Aurelius, Seneca, Epictetus, and actionable protocols.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Self Fortitude Age</itunes:name>
+      <itunes:email>jorge.saojorge.legiao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://self-fortitude-age.github.io/sfa-podcast/podcast_cover_3000.jpg"/>
+    <image>
+      <url>https://self-fortitude-age.github.io/sfa-podcast/podcast_cover_3000.jpg</url>
+      <title>Self Fortitude Age</title>
+      <link>https://www.youtube.com/@SelfFortitudeAge</link>
+    </image>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Philosophy"/>
+    </itunes:category>
+    <itunes:category text="Health &amp; Fitness">
+      <itunes:category text="Mental Health"/>
+    </itunes:category>
+    <item>
+      <title>Stoic Psychology: Reclaiming Your Emotional Sovereignty</title>
+      <description><![CDATA[Modern life is a constant bid for your attention and emotional reaction. From the ping of a notification to the weight of social expectation, the external world is designed to keep you off-balance. This compilation examines the psychological mechanisms that make us vulnerable to these pressures.
+
+We explore the roots of people-pleasing, the fear of judgment, and the exhausting cycle of overthinking. By applying Stoic principles to modern psychological triggers, we move from reactive defense to a grounded, internal locus of control. This is not about suppressing emotion, but about understanding the contract you sign when you let others influence your mood.
+
+Use this two-hour session as a deep dive into self-fortitude. There are no quick fixes here, only the steady work of understanding why you react the way you do and how to reclaim your composure.
+
+00:00:00 Why You Let Other People Control Your Mood
+00:12:21 WHY YOU FEAR BEING JUDGED
+00:12:34 WHY YOU TAKE EVERYTHING SO PERSONALLY
+00:29:54 HOW TO STAY CALM WHEN SOMEONE PROVOKES YOU
+00:49:00 WHY YOU KEEP OVERTHINKING EVERYTHING
+01:06:09 YOU DON'T NEED TO RESPOND TO EVERYTHING
+01:21:24 WHY YOU CAN'T SAY NO
+01:38:58 HOW TO STOP SEEKING VALIDATION
+01:56:50 THE STOIC WAY TO DEAL WITH FAILURE]]></description>
+      <guid isPermaLink="false">sfa-comp-self_fortitude_vol02_20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 15:33:41 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/sfa-podcast/releases/download/audio-assets/Self_Fortitude_Vol02_20261216.mp3" length="184690157" type="audio/mpeg"/>
+      <itunes:title>Stoic Psychology: Reclaiming Your Emotional Sovereignty</itunes:title>
+      <itunes:duration>02:08:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Introduction"/>
+        <psc:chapter start="00:00:28" title="Why You Let Other People Control Your Mood"/>
+        <psc:chapter start="00:12:49" title="WHY YOU FEAR BEING JUDGED"/>
+        <psc:chapter start="00:13:02" title="WHY YOU TAKE EVERYTHING SO PERSONALLY"/>
+        <psc:chapter start="00:30:22" title="HOW TO STAY CALM WHEN SOMEONE PROVOKES YOU"/>
+        <psc:chapter start="00:49:28" title="WHY YOU KEEP OVERTHINKING EVERYTHING"/>
+        <psc:chapter start="01:06:37" title="YOU DON'T NEED TO RESPOND TO EVERYTHING"/>
+        <psc:chapter start="01:21:52" title="WHY YOU CAN'T SAY NO"/>
+        <psc:chapter start="01:39:26" title="HOW TO STOP SEEKING VALIDATION"/>
+        <psc:chapter start="01:57:18" title="THE STOIC WAY TO DEAL WITH FAILURE"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Stoic Psychology: Breaking the Need for Approval &amp; Control</title>
+      <description><![CDATA[The modern landscape demands constant justification and emotional reactivity. This compilation examines the psychological mechanisms that tether our sense of worth to the opinions of others and the volatile nature of our own impulses. We move past the surface-level advice to look at the evolutionary and cognitive roots of why we feel the need to be right and why we struggle with apathy.
+
+Stoicism is not about the suppression of feeling, but the refinement of judgment. Through these selected episodes, we analyze the spotlight effect and the social-threat responses that dictate our behavior in high-stakes environments. The goal is not a weekend transformation, but a steady recalibration of how you perceive your own internal landscape.
+
+Use this uninterrupted session for deep focus or as a background for reflection. These discussions provide the framework for building a more resilient, less reactive version of yourself through consistent psychological practice.
+
+00:00:00 WHAT IF YOU JUST DON'T WANT TO?
+00:12:30 Stop Explaining Yourself: The Stoic Art of Overcoming Approval Seeking
+00:29:14 Why You Care What People Think (And How to Stop)
+00:54:52 CONTROL YOUR EMOTIONS
+01:18:35 BE EMOTIONALLY STRONG
+01:35:35 EMOTIONAL DETACHMENT ≠ NOT CARING
+01:56:47 WHY YOU ALWAYS NEED TO BE RIGHT]]></description>
+      <guid isPermaLink="false">sfa-comp-self_fortitude_vol01_20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 15:33:28 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/sfa-podcast/releases/download/audio-assets/Self_Fortitude_Vol01_20261216.mp3" length="189023265" type="audio/mpeg"/>
+      <itunes:title>Stoic Psychology: Breaking the Need for Approval &amp; Control</itunes:title>
+      <itunes:duration>02:11:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Introduction"/>
+        <psc:chapter start="00:00:27" title="WHAT IF YOU JUST DON'T WANT TO?"/>
+        <psc:chapter start="00:12:57" title="Stop Explaining Yourself: The Stoic Art of Overcoming Approval Seeking"/>
+        <psc:chapter start="00:29:41" title="Why You Care What People Think (And How to Stop)"/>
+        <psc:chapter start="00:55:17" title="CONTROL YOUR EMOTIONS"/>
+        <psc:chapter start="01:19:00" title="BE EMOTIONALLY STRONG"/>
+        <psc:chapter start="01:36:00" title="EMOTIONAL DETACHMENT ≠ NOT CARING"/>
+        <psc:chapter start="01:57:09" title="WHY YOU ALWAYS NEED TO BE RIGHT"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Your Perfectionism Is Actually Just Arrogance</title>
+      <description><![CDATA[You aren’t a perfectionist because your standards are high. You’re a perfectionist because you’re too arrogant to be seen failing at something that matters. This obsession with getting everything right the first time is a defensive wall built to protect a fragile ego from the friction of reality. You would rather stay in the safety of your own head where your work is flawless than step into the real world and risk looking like a beginner.
+
+Every time you wait for the perfect moment, you trade actual progress for a mental image that will never exist. This is the Oiesis Trap: the false belief that your unproven potential is a valid substitute for real, messy results. You are not fine-tuning; you are hiding. To break the cycle, you must treat your ego like a tool that needs to be blunted against the stone of reality. High standards mean you finish what you start. Stop protecting the version of yourself that doesn't exist and start respecting the man who shows up.
+
+Subscribe to command your ego and master self-fortitude.
+
+#stoicism #psychology #selfmastery #discipline #philosophy]]></description>
+      <guid isPermaLink="false">sfa-ep-037</guid>
+      <pubDate>Wed, 16 Dec 2026 15:33:12 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/sfa-podcast/releases/download/audio-assets/sfa_ep_037.mp3" length="13919792" type="audio/mpeg"/>
+      <itunes:title>Your Perfectionism Is Actually Just Arrogance</itunes:title>
+      <itunes:duration>00:09:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>37</itunes:episode>
+    </item>
+    <item>
+      <title>Your Regret Is Just a Cheap Shield for Your Ego</title>
+      <description><![CDATA[Wallowing in continuous regret is not a mark of high character—it is a lazy defense mechanism engineered by your own pride. Sitting in quiet shame demands zero discipline, requires zero sweat, and repairs absolutely nothing. It simply protects your ego from the brutal work of changing your daily conduct while allowing your life to rot in total stasis.
+
+In this video, we dismantle the penance trap through applied Stoic discipline. Learn how to break the predictable four-step cycle of self-sabotage, apply Seneca's principle of cutting away past suffering, and enforce the 24-Hour Restitution Pause to replace emotional theater with cold, unglamorous corrective action.
+
+Stop paying for past blunders with useless self-flagellation. Take the right branch of the fork, drop the tragic act, and settle your debts through relentless execution starting today.
+
+Subscribe to Self Fortitude Age for unsentimental self-command and applied Stoic discipline.
+
+#stoicism #psychology #selfmastery #emotionalintelligence #philosophy]]></description>
+      <guid isPermaLink="false">sfa-ep-036</guid>
+      <pubDate>Wed, 16 Dec 2026 15:32:31 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/sfa-podcast/releases/download/audio-assets/sfa_ep_036.mp3" length="15606898" type="audio/mpeg"/>
+      <itunes:title>Your Regret Is Just a Cheap Shield for Your Ego</itunes:title>
+      <itunes:duration>00:10:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>36</itunes:episode>
+    </item>
+    <item>
+      <title>Your Pride Is Actually Killing Your Progress</title>
+      <description><![CDATA[You pride yourself on being the man everyone leans on, but carrying everything alone isn't strength. It is pure vanity. You are terrified of what happens to your reputation the second you admit you can't take it. This is the Fortress Ego Trap: a cycle of self-destruction where you volunteer for burdens just to feel indispensable, only to end up in isolation and burnout.
+
+True fortitude isn't carrying a weight until you break; it is having the courage to drop what was never yours to hold. In this breakdown, we examine the four stages of the hero's default and provide three practical rules to reclaim your focus. Stop using quiet suffering to feel superior. It is time to audit your duties and master the ten-second refusal.
+
+Subscribe to command your ego and build a life of actual power.
+
+#stoicism #psychology #selfmastery #emotionalintelligence #philosophy]]></description>
+      <guid isPermaLink="false">sfa-ep-035</guid>
+      <pubDate>Wed, 16 Dec 2026 15:31:41 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/sfa-podcast/releases/download/audio-assets/sfa_ep_035.mp3" length="16330927" type="audio/mpeg"/>
+      <itunes:title>Your Pride Is Actually Killing Your Progress</itunes:title>
+      <itunes:duration>00:11:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>35</itunes:episode>
+    </item>
+  </channel>
+</rss>
